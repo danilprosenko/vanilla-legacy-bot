@@ -1,0 +1,61 @@
+{
+  "version": 8,
+  "instances": [
+    {
+      "serverName": "VANILLA LEGACY",
+      "discord": {
+        "token": ""
+      },
+      "server": {
+        "ip": "45.11.18.95",
+        "port": 16122,
+        "steamQueryPort": 16008,
+        "onlineProvider": "A2S",
+        "queryTimeout": 5.0,
+        "statusFile": {
+          "mode": "sftp",
+          "host": "node11.pterohost.com",
+          "port": 2022,
+          "username": "mvxtjdz6.8d9eab94",
+          "password": "",
+          "passwordEnv": "DAYZ_SFTP_PASSWORD",
+          "path": "profiles/VANILLA_LEGACY/VANILLA_LEGACY_STATUS.json",
+          "timeoutSeconds": 5,
+          "maxAgeSeconds": 60,
+          "cacheSeconds": 10
+        }
+      },
+      "timezone": "Europe/Moscow",
+      "emojis": {
+        "player": "👥",
+        "queue": "👥"
+      },
+      "updater": {
+        "intervalSeconds": 15
+      },
+      "restart": {
+        "enabled": true,
+        "times": ["20:00", "00:00", "04:00", "08:00", "12:00", "16:00"],
+        "warningMinutes": 10
+      },
+      "wipe": {
+        "lastWipe": "2026-12-04T00:00:00+03:00",
+        "intervalDays": 30
+      },
+      "status": {
+        "serverName": "VANILLA LEGACY",
+        "showServerName": false,
+        "blockSeconds": 15,
+        "playersBlock": "${emoji.player} ${online} / ${max}${status.queueBlock}",
+        "queueBlock": "${emoji.queue} Очередь: ${queue}",
+        "showQueueIfNotActive": true,
+        "timeBlock": "🕒 Время на сервере: ${time}",
+        "restartBlock": "⏳ До следующего рестарта: ${restart}",
+        "restartWarningBlock": "⚠️ Следующий рестарт через: ${restart}",
+        "wipeBlock": "🧹 Прошлый вайп: ${wipe}",
+        "activityType": "PLAYING",
+        "serverOfflineMessage": "🔴 Сервер офлайн"
+      }
+    }
+  ]
+}
